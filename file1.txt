@@ -1,3 +1,0 @@
-we are on third commit and we are commiting with practicepy.ipynb
-
-we are in branch
